@@ -23,7 +23,29 @@ A sleek, borderless nano clock application written in Rust with a transparent ba
 4. **⚪ White/Black** - Black text on white background
 5. **🟢 Green/Dark** - Light green text on dark green background
 
-## Installation
+## 🚀 Quick Start
+
+### Download Pre-built Binaries (Recommended)
+
+**Latest Release: v1.0.0**
+
+#### macOS (Apple Silicon M1/M2)
+```bash
+curl -L -o nano-clock-macos-arm64.tar.gz "https://github.com/abdshomad/nano-clock/releases/download/v1.0.0/nano-clock-macos-arm64.tar.gz"
+tar -xzf nano-clock-macos-arm64.tar.gz
+cd nano-clock-macos-arm64
+./nano-clock
+```
+
+#### macOS (Intel)
+```bash
+curl -L -o nano-clock-macos-x86_64.tar.gz "https://github.com/abdshomad/nano-clock/releases/download/v1.0.0/nano-clock-macos-x86_64.tar.gz"
+tar -xzf nano-clock-macos-x86_64.tar.gz
+cd nano-clock-macos-x86_64
+./nano-clock
+```
+
+### Build from Source
 
 1. Make sure you have Rust installed on your system
 2. Clone or download this project
@@ -86,7 +108,17 @@ The application displays as a sleek, vertical nano clock:
 - **Style**: Borderless, transparent, always on top
 - **Updates**: Smooth real-time updates every 100ms
 
-## Development
+## 📦 Releases
+
+### Current Release: v1.0.0
+- **macOS ARM64**: [Download](https://github.com/abdshomad/nano-clock/releases/download/v1.0.0/nano-clock-macos-arm64.tar.gz) (2.2 MB)
+- **macOS Intel**: [Download](https://github.com/abdshomad/nano-clock/releases/download/v1.0.0/nano-clock-macos-x86_64.tar.gz) (2.3 MB)
+
+### Release Notes
+- [v1.0.0 Release Notes](RELEASE_NOTES_v1.0.0.md)
+- [All Releases](https://github.com/abdshomad/nano-clock/releases)
+
+## 🔮 Development
 
 This is a nano-sized implementation that can be extended with:
 - More color schemes
@@ -97,3 +129,4 @@ This is a nano-sized implementation that can be extended with:
 - System tray integration
 - Position memory
 - Multiple clock instances
+- Linux and Windows support
